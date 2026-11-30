@@ -73,7 +73,7 @@ function CategorySlider({
       </div>
 
       {/* Cards viewport */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
         {category.products.slice(idx, idx + VISIBLE).map((product) => (
           <ProductCard
             key={product.name}
@@ -94,7 +94,7 @@ export default function Products() {
   return (
     <section
       id="products"
-      className="relative overflow-hidden bg-gradient-to-b from-[#0E1B36] via-[#091325] to-[#060B17] py-20 lg:py-28 border-t border-white/[0.06]"
+      className="relative overflow-hidden bg-gradient-to-b from-[#0E1B36] via-[#091325] to-[#060B17] py-14 lg:py-20 border-t border-white/[0.06]"
     >
       {/* Matching ambient cobalt / cyan / indigo lighting */}
       <div

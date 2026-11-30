@@ -42,13 +42,13 @@ export default function Footer() {
             </a>
 
             <p className="text-sm text-slate-300/75 leading-relaxed max-w-md">
-              Delivering innovative, high-performance industrial printing and
-              digital signage solutions engineered for reliability and designed
+              Delivering precision-engineered, high-performance printing and
+              digital signage solutions built for reliability and designed
               for impact.
             </p>
 
             <span className="inline-flex w-fit items-center gap-2 rounded-full border border-[#38BDF8]/25 bg-[#38BDF8]/10 px-3.5 py-1 text-xs font-medium text-[#38BDF8]">
-              Innovation • Quality • Reliability
+              Precision • Quality • Reliability
             </span>
           </div>
 
@@ -106,7 +106,7 @@ export default function Footer() {
             © {CURRENT_YEAR} Saisign. All rights reserved.
           </p>
           <p className="text-xs bg-gradient-to-r from-slate-400 via-[#38BDF8]/80 to-[#818CF8]/80 bg-clip-text text-transparent font-medium">
-            Innovative Technology for a Smarter Tomorrow.
+            Precision Printing for a Bolder Brand.
           </p>
         </div>
       </div>

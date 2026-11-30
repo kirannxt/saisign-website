@@ -14,39 +14,50 @@ export default function ProductCard({ product, onViewDetails }: Props) {
 
   return (
     <div
-      className={`group flex flex-col justify-between bg-white/[0.045] border border-white/10 rounded-xl p-3.5 text-center backdrop-blur-sm transition-all duration-300 ${
+      className={`group relative flex flex-col bg-white rounded-2xl overflow-hidden shadow-md transition-all duration-300 ${
         product.hasDescription
-          ? "cursor-pointer hover:border-[#38BDF8]/50 hover:bg-white/[0.08] hover:shadow-xl hover:shadow-[#2563EB]/20 hover:-translate-y-1"
-          : "hover:border-white/20 hover:bg-white/[0.06]"
+          ? "cursor-pointer hover:shadow-2xl hover:shadow-[#2563EB]/20 hover:-translate-y-1"
+          : "hover:shadow-lg"
       }`}
       onClick={handleClick}
       role={product.hasDescription ? "button" : undefined}
       tabIndex={product.hasDescription ? 0 : undefined}
-      onKeyDown={(e) =>
-        product.hasDescription && e.key === "Enter" && handleClick()
-      }
-      aria-label={
-        product.hasDescription ? `View details for ${product.name}` : undefined
-      }
+      onKeyDown={(e) => product.hasDescription && e.key === "Enter" && handleClick()}
+      aria-label={product.hasDescription ? `View details for ${product.name}` : undefined}
     >
-      <div className="w-full rounded-lg bg-white/95 p-3 flex items-center justify-center overflow-hidden shadow-inner">
+      {/* Top accent line */}
+      <div className="h-[3px] w-full bg-gradient-to-r from-[#2563EB] via-[#6366F1] to-[#38BDF8] scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
+
+      {/* Image area */}
+      <div className="relative flex items-center justify-center bg-slate-50 px-6 pt-6 pb-4 h-48 overflow-hidden">
         <img
           src={product.image}
           alt={product.name}
-          className="w-full h-40 object-contain transition-transform duration-300 group-hover:scale-105"
+          className="max-h-full max-w-full object-contain transition-transform duration-400 group-hover:scale-108"
+          style={{ transition: "transform 0.4s ease" }}
           loading="lazy"
         />
       </div>
 
-      <div className="mt-3.5 flex flex-col items-center gap-1.5 px-1">
-        <p className="text-sm font-medium text-slate-100 leading-snug group-hover:text-white transition-colors">
+      {/* Divider */}
+      <div className="h-px bg-slate-100 mx-4" />
+
+      {/* Info */}
+      <div className="flex flex-col flex-1 px-4 py-3 gap-3">
+        <p
+          className="text-[13px] font-semibold text-slate-800 leading-snug line-clamp-2"
+          style={{ fontFamily: "Poppins, sans-serif" }}
+        >
           {product.name}
         </p>
+
         {product.hasDescription && (
-          <span className="inline-flex items-center gap-1 text-[11px] font-medium text-[#38BDF8]/85 group-hover:text-[#38BDF8]">
-            View Specs
-            <ArrowUpRight className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </span>
+          <div className="mt-auto">
+            <span className="inline-flex items-center gap-1.5 rounded-lg bg-[#2563EB] px-3 py-1.5 text-[11px] font-semibold text-white tracking-wide transition-all duration-200 group-hover:bg-[#1d4ed8] group-hover:shadow-md group-hover:shadow-[#2563EB]/40">
+              View Specs
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </span>
+          </div>
         )}
       </div>
     </div>

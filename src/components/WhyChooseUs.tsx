@@ -11,9 +11,9 @@ const features = [
   },
   {
     icon: Lightbulb,
-    title: "Innovative Technology",
+    title: "Advanced Engineering",
     description:
-      "We leverage cutting-edge technology to deliver solutions that keep your business ahead of the curve.",
+      "We leverage cutting-edge printing technology to deliver solutions that keep your business ahead of the curve.",
   },
   {
     icon: Gauge,
@@ -33,7 +33,7 @@ export default function WhyChooseUs() {
   return (
     <section
       id="why-us"
-      className="relative overflow-hidden bg-gradient-to-b from-[#060B17] via-[#0B1428] to-[#0E1B36] py-20 lg:py-28 border-t border-white/[0.06]"
+      className="relative overflow-hidden bg-gradient-to-b from-[#060B17] via-[#0B1428] to-[#0E1B36] py-14 lg:py-20 border-t border-white/[0.06]"
     >
       {/* Matching ambient cobalt / cyan / indigo accents */}
       <div
@@ -50,7 +50,7 @@ export default function WhyChooseUs() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="text-center mb-14"
+          className="text-center mb-10"
         >
           <span className="inline-block rounded-full border border-[#38BDF8]/30 bg-[#38BDF8]/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-[#38BDF8] mb-4">
             Why Saisign

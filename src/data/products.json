@@ -7,44 +7,163 @@
         {
           "name": "IWT 0101 i3200 HYBIRD MACHINE",
           "image": "/images/IWT 0101 i3200 HYBIRD MACHINE.png",
-          "descriptionImage": "/images/IWT 0101 i3200 HYBIRD MACHINE DESCRIPTION.png",
-          "hasDescription": true
+          "hasDescription": true,
+          "specs": {
+            "model": "IWT-0101-i3200 (HYBRID Eco-solvent)",
+            "rows": [
+              { "label": "Printing Technology", "value": "Epson i3200" },
+              { "label": "Print Width", "value": "74 inch" },
+              {
+                "label": "Speed & Resolution (Sqft/hr)",
+                "value": "3 PASS: 300 | 4 PASS: 200 | 6 PASS: 120 | 8 PASS: 90",
+                "note": "On sunboard the speed may vary according to quality and size"
+              },
+              {
+                "label": "Parts Used",
+                "value": "HIWIN mute rail guide | Ultraprint / Maintop / Photoprint RIP Software | Germany IGUS Power cable"
+              },
+              {
+                "label": "Other Features",
+                "value": "Rear-front-heater | Infrared Heater | Paper stuck sensor"
+              }
+            ]
+          }
         },
         {
           "name": "IWT 0408 512i 1024i-4 8 HEADS MACHINE",
           "image": "/images/IWT 0408 512i 1024i-4 8 HEADS MACHINE.png",
-          "descriptionImage": "/images/IWT 0408 512i 1024i-4 8 HEADS MACHINE DESCRIPTION.png",
-          "hasDescription": true
+          "hasDescription": true,
+          "specs": {
+            "model": "IWT-0408-512i/1024i (4/8 Heads)",
+            "rows": [
+              { "label": "Printing Technology", "value": "Konica 512i / 1024i" },
+              { "label": "Print Width", "value": "126 inch" },
+              {
+                "label": "Speed & Resolution (Sqft/hr)",
+                "value": "4 PASS: 800 | 6 PASS: 600 | 8 PASS: 400"
+              },
+              {
+                "label": "Parts Used",
+                "value": "HIWIN mute rail guide | Ultraprint / Maintop RIP Software | Germany IGUS Power cable"
+              },
+              {
+                "label": "Other Features",
+                "value": "Rear-front-heater | Infrared Heater | Paper stuck sensor"
+              }
+            ]
+          }
         },
         {
           "name": "IWT-0204-i3200 XP600 1-2 HEADS MACHINE",
           "image": "/images/IWT-0204-i3200 XP600 1-2 HEADS MACHINE.png",
-          "descriptionImage": "/images/IWT-0204-i3200 XP600 1-2 HEADS MACHINE DESCRIPTION.png",
-          "hasDescription": true
+          "hasDescription": true,
+          "specs": {
+            "model": "IWT-0204-i3200/XP600 (1-2 Heads)",
+            "rows": [
+              { "label": "Printing Technology", "value": "Epson i3200 / XP600" },
+              { "label": "Print Width", "value": "74 inch" },
+              {
+                "label": "Speed & Resolution (Sqft/hr)",
+                "value": "3 PASS: 180 | 4 PASS: 140 | 6 PASS: 100 | 8 PASS: 70"
+              },
+              {
+                "label": "Parts Used",
+                "value": "HIWIN mute rail guide | Ultraprint / Maintop RIP Software | Germany IGUS Power cable"
+              },
+              {
+                "label": "Other Features",
+                "value": "Rear-front-heater | Infrared Heater | Paper stuck sensor"
+              }
+            ]
+          }
         },
         {
           "name": "IWT-0408 4 HEADS MACHINE",
           "image": "/images/IWT-0408 4 HEADS MACHINE.png",
-          "descriptionImage": "/images/IWT-0408 4 HEADS MACHINE DESCRIPTION.png",
-          "hasDescription": true
+          "hasDescription": true,
+          "specs": {
+            "model": "IWT-0408 (4 Heads)",
+            "rows": [
+              { "label": "Printing Technology", "value": "Konica 512i" },
+              { "label": "Print Width", "value": "126 inch" },
+              {
+                "label": "Speed & Resolution (Sqft/hr)",
+                "value": "4 PASS: 600 | 6 PASS: 450 | 8 PASS: 300"
+              },
+              {
+                "label": "Parts Used",
+                "value": "HIWIN mute rail guide | Ultraprint / Maintop RIP Software | Germany IGUS Power cable"
+              },
+              {
+                "label": "Other Features",
+                "value": "Rear-front-heater | Infrared Heater | Paper stuck sensor"
+              }
+            ]
+          }
         },
         {
           "name": "IWT-0408 512i 1024i 4 8 HEADS MACHINE",
           "image": "/images/IWT-0408 512i 1024i 4 8 HEADS MACHINE.png",
-          "descriptionImage": "/images/IWT-0408 512i 1024i 4 8 HEADS MACHINE DESCRIPTION.png",
-          "hasDescription": true
+          "hasDescription": true,
+          "specs": {
+            "model": "IWT-0408-512i/1024i (4/8 Heads)",
+            "rows": [
+              { "label": "Printing Technology", "value": "Konica 512i / 1024i" },
+              { "label": "Print Width", "value": "126 inch" },
+              {
+                "label": "Speed & Resolution (Sqft/hr)",
+                "value": "4 PASS: 800 | 6 PASS: 600 | 8 PASS: 400"
+              },
+              {
+                "label": "Parts Used",
+                "value": "HIWIN mute rail guide | Ultraprint / Maintop RIP Software | Germany IGUS Power cable"
+              },
+              {
+                "label": "Other Features",
+                "value": "Rear-front-heater | Infrared Heater | Paper stuck sensor"
+              }
+            ]
+          }
         },
         {
           "name": "IWT-512Ii 8 HEADS MACHINE",
           "image": "/images/IWT-512Ii 8 HEADS MACHINE.png",
-          "descriptionImage": "/images/IWT-512Ii 8 HEADS MACHINE DESCRIPTION.png",
-          "hasDescription": true
+          "hasDescription": true,
+          "specs": {
+            "model": "IWT-512i (8 Heads)",
+            "rows": [
+              { "label": "Printing Technology", "value": "Konica 512i" },
+              { "label": "Print Width", "value": "126 inch" },
+              {
+                "label": "Speed & Resolution (Sqft/hr)",
+                "value": "4 PASS: 1000 | 6 PASS: 750 | 8 PASS: 500"
+              },
+              {
+                "label": "Parts Used",
+                "value": "HIWIN mute rail guide | Ultraprint / Maintop RIP Software | Germany IGUS Power cable"
+              },
+              {
+                "label": "Other Features",
+                "value": "Rear-front-heater | Infrared Heater | Paper stuck sensor"
+              }
+            ]
+          }
         },
         {
           "name": "LAMINATION HC02 MACHINE",
           "image": "/images/LAMINATION HC02 MACHINE.png",
-          "descriptionImage": "/images/LAMINATION HC02 MACHINE DESCRIPTION.png",
-          "hasDescription": true
+          "hasDescription": true,
+          "specs": {
+            "model": "LAMINATION HC02",
+            "rows": [
+              { "label": "Type", "value": "Hot & Cold Lamination" },
+              { "label": "Max Lamination Width", "value": "1600 mm" },
+              { "label": "Max Roll Diameter", "value": "150 mm" },
+              { "label": "Speed", "value": "0–8 m/min" },
+              { "label": "Temperature Range", "value": "0–130°C" },
+              { "label": "Power", "value": "220V / 50Hz" }
+            ]
+          }
         }
       ]
     },
@@ -52,61 +171,17 @@
       "id": "printer-heads",
       "label": "Printer Head",
       "products": [
-        {
-          "name": "EPSON DX5",
-          "image": "/images/EPSON DX5.png",
-          "hasDescription": false
-        },
-        {
-          "name": "EPSON I1600 (A1 E1 U1)",
-          "image": "/images/EPSON I1600 (A1 E1 U1).png",
-          "hasDescription": false
-        },
-        {
-          "name": "EPSON I3200 (A1 E1 U1)",
-          "image": "/images/EPSON I3200 (A1 E1 U1).png",
-          "hasDescription": false
-        },
-        {
-          "name": "EPSON XP600 (A1 E1 U1)",
-          "image": "/images/EPSON XP600 (A1 E1 U1).png",
-          "hasDescription": false
-        },
-        {
-          "name": "GREEN CLEANING STICKS",
-          "image": "/images/GREEN CLEANING STICKS.png",
-          "hasDescription": false
-        },
-        {
-          "name": "HY FILTER CAPSULE",
-          "image": "/images/HY FILTER CAPSULE.png",
-          "hasDescription": false
-        },
-        {
-          "name": "KHF-30 INK PUMP (7W 24V)",
-          "image": "/images/KHF-30 INK PUMP (7W 24V).png",
-          "hasDescription": false
-        },
-        {
-          "name": "KONICA 512 42PL & 35PL",
-          "image": "/images/KONICA 512 42PL & 35PL.png",
-          "hasDescription": false
-        },
-        {
-          "name": "KONICA 512i 30PL",
-          "image": "/images/KONICA 512i 30PL.png",
-          "hasDescription": false
-        },
-        {
-          "name": "KONICA 1024i 30PL & KONICA 1024i 13PL",
-          "image": "/images/KONICA 1024i 30PL & KONICA 1024i 13PL.png",
-          "hasDescription": false
-        },
-        {
-          "name": "RICOH GEN5-UV",
-          "image": "/images/RICOH GEN5-UV.png",
-          "hasDescription": false
-        }
+        { "name": "EPSON DX5", "image": "/images/EPSON DX5.png", "hasDescription": false },
+        { "name": "EPSON I1600 (A1 E1 U1)", "image": "/images/EPSON I1600 (A1 E1 U1).png", "hasDescription": false },
+        { "name": "EPSON I3200 (A1 E1 U1)", "image": "/images/EPSON I3200 (A1 E1 U1).png", "hasDescription": false },
+        { "name": "EPSON XP600 (A1 E1 U1)", "image": "/images/EPSON XP600 (A1 E1 U1).png", "hasDescription": false },
+        { "name": "GREEN CLEANING STICKS", "image": "/images/GREEN CLEANING STICKS.png", "hasDescription": false },
+        { "name": "HY FILTER CAPSULE", "image": "/images/HY FILTER CAPSULE.png", "hasDescription": false },
+        { "name": "KHF-30 INK PUMP (7W 24V)", "image": "/images/KHF-30 INK PUMP (7W 24V).png", "hasDescription": false },
+        { "name": "KONICA 512 42PL & 35PL", "image": "/images/KONICA 512 42PL & 35PL.png", "hasDescription": false },
+        { "name": "KONICA 512i 30PL", "image": "/images/KONICA 512i 30PL.png", "hasDescription": false },
+        { "name": "KONICA 1024i 30PL & KONICA 1024i 13PL", "image": "/images/KONICA 1024i 30PL & KONICA 1024i 13PL.png", "hasDescription": false },
+        { "name": "RICOH GEN5-UV", "image": "/images/RICOH GEN5-UV.png", "hasDescription": false }
       ]
     },
     {
@@ -148,20 +223,47 @@
         {
           "name": "SOLVENT INK 30PL",
           "image": "/images/SOLVENT INK 30PL.png",
-          "descriptionImage": "/images/SOLVENT INK 30PL DESCRIPTION.png",
-          "hasDescription": true
+          "hasDescription": true,
+          "specs": {
+            "model": "SOLVENT INK 30PL",
+            "rows": [
+              { "label": "Type", "value": "Solvent Ink" },
+              { "label": "Compatible Heads", "value": "Konica 512 30PL" },
+              { "label": "Colors", "value": "C, M, Y, K, LC, LM" },
+              { "label": "Pack Size", "value": "1 Litre / 5 Litre" },
+              { "label": "Application", "value": "Outdoor / Indoor Flex, Vinyl, Banner" }
+            ]
+          }
         },
         {
           "name": "ECO SOLVENT INK i3200 XP600 DX SEARIES",
           "image": "/images/ECO SOLVENT INK i3200 XP600 DX SEARIES.png",
-          "descriptionImage": "/images/ECO SOLVENT INK i3200 XP600 DX SEARIES DESCRIPTION.png",
-          "hasDescription": true
+          "hasDescription": true,
+          "specs": {
+            "model": "ECO SOLVENT INK – i3200 / XP600 / DX Series",
+            "rows": [
+              { "label": "Type", "value": "Eco-Solvent Ink" },
+              { "label": "Compatible Heads", "value": "Epson i3200, XP600, DX5, DX7" },
+              { "label": "Colors", "value": "C, M, Y, K, LC, LM" },
+              { "label": "Pack Size", "value": "1 Litre / 5 Litre" },
+              { "label": "Application", "value": "Flex, Vinyl, Canvas, One-way Vision" }
+            ]
+          }
         },
         {
           "name": "UV INK",
           "image": "/images/UV INK.png",
-          "descriptionImage": "/images/UV INK DESCRIPTION.png",
-          "hasDescription": true
+          "hasDescription": true,
+          "specs": {
+            "model": "UV INK",
+            "rows": [
+              { "label": "Type", "value": "UV Curable Ink" },
+              { "label": "Compatible Heads", "value": "Ricoh Gen5, Konica 1024i" },
+              { "label": "Colors", "value": "C, M, Y, K, W, Varnish" },
+              { "label": "Pack Size", "value": "1 Litre / 5 Litre" },
+              { "label": "Application", "value": "Rigid & Flexible substrates, Glass, Acrylic, Wood" }
+            ]
+          }
         }
       ]
     }
